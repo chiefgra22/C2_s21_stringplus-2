@@ -8,7 +8,7 @@ LDFLAGS = -lm
 UNAME := $(shell uname -s)
 
 ifeq ($(UNAME),Linux)
-	LDFLAGS += -lcheck
+	LDFLAGS += -lcheck -lsubunit
 	OPEN=xdg-open
 endif
 ifeq ($(UNAME),Darwin)
