@@ -3,14 +3,17 @@ CFLAGS := -std=c11 -Wall -Werror -Wextra
 
 LIB_NAME := s21_string.a
 FILESTEST = main.c test_strstr.c test_strerror.c test_strrchr.c test_strpbrk.c test_strlen.c test_strcspn.c test_strncpy.c test_strncmp.c test_strchr.c test_strncat.c test_memcpy.c test_memchr.c test_memcmp.c test_memset.c test_to_lower.c test_to_upper.c test_trim.c test_insert.c test_strtok.c test_sprintf.c test_sscanf.c
-LDFLAGS = -lm -L$(shell pkg-config --cflags --libs check)
+LDFLAGS = -lm
+
 
 UNAME := $(shell uname -s)
 
 ifeq ($(UNAME),Linux)
+	LDFLAGS += -lcheck
 	OPEN=xdg-open
 endif
 ifeq ($(UNAME),Darwin)
+	LDFLAGS += -L$(shell pkg-config --cflags --libs check)
 	OPEN=open
 endif
 
