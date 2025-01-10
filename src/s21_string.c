@@ -28,7 +28,7 @@ static char *macos_error_messages[] = {
 
     "Input/output error",
 
-    "No such device or address",
+    "Device not configured",
 
     "Argument list too long",
 
@@ -38,9 +38,9 @@ static char *macos_error_messages[] = {
 
     "No child processes",
 
-    "Try again",
+    "Resource deadlock avoided",
 
-    "Not enough memory",
+    "Cannot allocate memory",
 
     "Permission denied",
 
@@ -48,11 +48,13 @@ static char *macos_error_messages[] = {
 
     "Block device required",
 
-    "Device or resource busy",
+    "Resource busy",
 
     "File exists",
 
     "Cross-device link",
+
+    "Operation not supported by device",
 
     "Not a directory",
 
@@ -74,117 +76,21 @@ static char *macos_error_messages[] = {
 
     "Illegal seek",
 
-    "Read-only filesystem",
+    "Read-only file system",
 
     "Too many links",
 
     "Broken pipe",
 
-    "Math argument out of domain of function",
+    "Numerical argument out of domain",
 
-    "Math result not representable",
-
-    "Resource deadlock avoided",
-
-    "File name too long",
-
-    "No locks available",
-
-    "Function not implemented",
-
-    "Directory not empty",
-
-    "Too many levels of symbolic links",
+    "Result too large",
 
     "Resource temporarily unavailable",
 
-    "No message of desired type",
+    "Operation now in progress",
 
-    "Identifier removed",
-
-    "Channel number out of range",
-
-    "Level 2 not synchronized",
-
-    "Level 3 halted",
-
-    "Level 3 reset",
-
-    "Link number out of range",
-
-    "Protocol driver not attached",
-
-    "No CSI structure available",
-
-    "Level 2 halted",
-
-    "Invalid request descriptor",
-
-    "Exchange full",
-
-    "No anouna available",
-
-    "Invalid request code",
-
-    "Invalid slot",
-
-    "Deadlock condition",
-
-    "Bad font file format",
-
-    "No data available",
-
-    "Timer expired",
-
-    "Out of streams resources",
-
-    "Machine is not on the network",
-
-    "Package not installed",
-
-    "Object is remote",
-
-    "Link has been severed",
-
-    "Advertise error",
-
-    "Srmount error",
-
-    "Communication error on send",
-
-    "Protocol error",
-
-    "Multihop attempted",
-
-    "RFS specific error",
-
-    "Bad message",
-
-    "Value too large for defined data type",
-
-    "Name not unique on network",
-
-    "File descriptor in bad state",
-
-    "Remote address changed",
-
-    "Can not access a needed shared library",
-
-    "Accessing a corrupted shared library",
-
-    ".lib section in a.out corrupted",
-
-    "Attempting to link in too many shared libraries",
-
-    "Cannot exec a shared library directly",
-
-    "Invalid or incomplete multibyte or wide character",
-
-    "Interrupted system call should be restarted",
-
-    "Streams pipe error",
-
-    "Too many users",
+    "Operation already in progress",
 
     "Socket operation on non-socket",
 
@@ -200,15 +106,15 @@ static char *macos_error_messages[] = {
 
     "Socket type not supported",
 
-    "Operation not supported on transport endpoint",
+    "Operation not supported",
 
     "Protocol family not supported",
 
-    "Address family not supported by protocol",
+    "Address family not supported by protocol family",
 
     "Address already in use",
 
-    "Cannot assign requested address",
+    "Can't assign requested address",
 
     "Network is down",
 
@@ -222,87 +128,107 @@ static char *macos_error_messages[] = {
 
     "No buffer space available",
 
-    "Transport endpoint is already connected",
+    "Socket is already connected",
 
-    "Transport endpoint is not connected",
+    "Socket is not connected",
 
-    "Cannot send after transport endpoint shutdown",
+    "Can't send after socket shutdown",
 
-    "Too many references: cannot splice",
+    "Too many references: can't splice",
 
-    "Connection timed out",
+    "Operation timed out",
 
     "Connection refused",
+
+    "Too many levels of symbolic links",
+
+    "File name too long",
 
     "Host is down",
 
     "No route to host",
 
-    "Operation already in progress",
+    "Directory not empty",
 
-    "Operation now in progress",
+    "Too many processes",
+
+    "Too many users",
+
+    "Disc quota exceeded",
 
     "Stale NFS file handle",
 
-    "Structure needs cleaning",
+    "Too many levels of remote in path",
 
-    "Not a XENIX named type file",
+    "RPC struct is bad",
 
-    "No XENIX semaphores available",
+    "RPC version wrong",
 
-    "Is a named type file",
+    "RPC prog. not avail",
 
-    "Remote I/O error",
+    "Program version wrong",
 
-    "Quota exceeded",
+    "Bad procedure for program",
 
-    "No medium found",
-
-    "Wrong medium type",
-
-    "Operation canceled",
-
-    "Required key not available",
-
-    "Key has expired",
-
-    "Key has been revoked",
-
-    "Key was rejected by service",
-
-    "Owner died"
-
-    "State not recoverable",
-
-    "Operation terminated due to signal",
-
-    "Hardware error detected",
-
-    "Hardware failure",
-
-    "Functionality not supported on this file system",
-
-    "File too large",
+    "No locks available",
 
     "Function not implemented",
 
-    "No message of desired type",
+    "Inappropriate file type or format",
+
+    "Authentication error",
+
+    "Need authenticator",
+
+    "Device power is off",
+
+    "Device error, e.g. paper out",
+
+    "Value too large to be stored in data type",
+
+    "Bad executable",
+
+    "Bad CPU type in executable",
+
+    "Shared library version mismatch",
+
+    "Malformed Macho file",
+
+    "Operation canceled",
 
     "Identifier removed",
 
-    "Channel number out of range",
+    "No message of desired type",
 
-    "Level 2 halted",
+    "Illegal byte sequence",
 
-    "Level 3 halted",
+    "Attribute not found",
 
-    "Level 3 reset",
+    "Bad message",
 
-    "Re-enter avoid (probably bug)",
+    "Reserved",
 
-    "Nested spin lock acquisition would cause deadlock",
+    "No message available on STREAM",
 
-    "Accessing a corrupted shared library"};
+    "Reserved",
+
+    "No STREAM resources",
+
+    "Not a STREAM",
+
+    "Protocol error",
+
+    "STREAM ioctl timeout",
+
+    "Operation not supported on socket",
+
+    "No such policy registered",
+
+    "State not recoverable",
+
+    "Previous owner died",
+
+    "Interface output queue is full"};
 #endif
 
 #if defined OS_LINUX
@@ -600,11 +526,15 @@ char *s21_strerror(int errnum) {
   if (errnum >= 0 && errnum < (int)array_size) {
     return macos_error_messages[errnum];
   }
+  const char *str2 = "Unknown error:";
+  int len = 15;
 #elif defined(OS_LINUX)
   s21_size_t array_size = sizeof(linux_error_messages) / sizeof(char *);
   if (errnum >= 0 && errnum < (int)array_size) {
     return linux_error_messages[errnum];
   }
+  const char *str2 = "Unknown error";
+  int len = 14;
 #endif
   int errnum2 = errnum;
   int k = 0;
@@ -612,14 +542,13 @@ char *s21_strerror(int errnum) {
     errnum2 /= 10;
     ++k;
   }
-  char buffer[12];
-  sprintf(buffer, "%d", errnum);
-  char *str = (char *)malloc(sizeof(char) * 15 + sizeof(buffer));
+  char buffer[16];
+  sprintf(buffer, " %d", errnum);
+  char *str = (char *)malloc(sizeof(char) * (len + 1) + sizeof(buffer));
   str[0] = '\0';
-  const char *str2 = "Unknown error ";
-  char *res = s21_strncat(str, str2, 14);
-  char *result = s21_strncat(res, buffer, k + 1);
-  result[15 + k] = '\0';
+  char *res = s21_strncat(str, str2, len);
+  char *result = s21_strncat(res, buffer, k + 2);
+  result[len + k + 1] = '\0';
   return result;
 }
 
@@ -1550,7 +1479,11 @@ char *s21_print_pointer(va_list args, char *p, format_spec *spec) {
   char *tempStart = p;
 
   if (address == 0) {
+#if defined(OS_MACOS)
+    const char *nil_str = "0x0";
+#elif defined(OS_LINUX)
     const char *nil_str = "(nil)";
+#endif
 
     while (*nil_str) {
       *p++ = *nil_str++;
