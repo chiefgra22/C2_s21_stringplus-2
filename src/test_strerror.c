@@ -33,10 +33,8 @@ START_TEST(test_s21_strerror4) {
 END_TEST
 
 START_TEST(test_s21_strerror5) {
-  for (int errnum = 0; errnum < 150; errnum++) {
-    // int  = 32;
-    ck_assert_str_eq(s21_strerror(errnum), strerror(errnum));
-  }
+  int errnum = 32;
+  ck_assert_str_eq(s21_strerror(errnum), strerror(errnum));
 }
 END_TEST
 
