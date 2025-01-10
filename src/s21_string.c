@@ -257,7 +257,7 @@ static char *linux_error_messages[] = {
 
     "Resource temporarily unavailable",
 
-    "Not enough space",
+    "Cannot allocate memory",
 
     "Permission denied",
 
@@ -269,7 +269,7 @@ static char *linux_error_messages[] = {
 
     "File exists",
 
-    "Cross-device link",
+    "Invalid cross-device link",
 
     "No such device",
 
@@ -293,7 +293,7 @@ static char *linux_error_messages[] = {
 
     "Illegal seek",
 
-    "Read-only filesystem",
+    "Read-only file system",
 
     "Too many links",
 
@@ -301,11 +301,11 @@ static char *linux_error_messages[] = {
 
     "Numerical argument out of domain",
 
-    "Result too large",
+    "Numerical result out of range",
 
     "Resource deadlock avoided",
 
-    "Filename too long",
+    "File name too long",
 
     "No locks available",
 
@@ -314,6 +314,8 @@ static char *linux_error_messages[] = {
     "Directory not empty",
 
     "Too many levels of symbolic links",
+
+    "Unknown error 41",
 
     "No message of desired type",
 
@@ -346,6 +348,8 @@ static char *linux_error_messages[] = {
     "Invalid request code",
 
     "Invalid slot",
+
+    "Unknown error 58",
 
     "Bad font file format",
 
@@ -387,7 +391,7 @@ static char *linux_error_messages[] = {
 
     "Remote address changed",
 
-    "Can't access a needed shared library",
+    "Can not access a needed shared library",
 
     "Accessing a corrupted shared library",
 
@@ -397,9 +401,11 @@ static char *linux_error_messages[] = {
 
     "Cannot exec a shared library directly",
 
-    "Illegal byte sequence",
+    "Invalid or incomplete multibyte or wide character",
 
     "Interrupted system call should be restarted",
+
+    "Streams pipe error",
 
     "Too many users",
 
@@ -431,7 +437,7 @@ static char *linux_error_messages[] = {
 
     "Network is unreachable",
 
-    "Network dropped connection because of reset",
+    "Network dropped connection on reset",
 
     "Software caused connection abort",
 
@@ -459,7 +465,7 @@ static char *linux_error_messages[] = {
 
     "Operation now in progress",
 
-    "Stale NFS file handle",
+    "Stale file handle",
 
     "Structure needs cleaning",
 
@@ -471,7 +477,7 @@ static char *linux_error_messages[] = {
 
     "Remote I/O error",
 
-    "Quota exceeded",
+    "Disk quota exceeded",
 
     "No medium found",
 
@@ -493,31 +499,7 @@ static char *linux_error_messages[] = {
 
     "Operation not possible due to RF-kill",
 
-    "Memory page has hardware error",
-
-    "Latency timeout occurred",
-
-    "Operation would block",
-
-    "File too large",
-
-    "No space left on device",
-
-    "Disk quota exceeded",
-
-    "Bad CPU type in executable",
-
-    "Shared library version mismatch",
-
-    "Major device number mismatch",
-
-    "Minor device number mismatch",
-
-    "Bad executable format"
-
-    "Invalid request descriptor",
-
-    "Cross-device link"};
+    "Memory page has hardware error"};
 #endif
 
 char *s21_strerror(int errnum) {
